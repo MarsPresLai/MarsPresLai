@@ -6,10 +6,6 @@
 
 Building full-stack web apps, AI-powered interactive tools, and systems software.
 
-[[https://img.shields.io/badge/GitHub-MarsPresLai-181717?style=flat-square&logo=github]](https://github.com/MarsPresLai)
-[[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin]](https://linkedin.com/in/your-handle)
-[[https://img.shields.io/badge/Email-Say_Hi-EA4335?style=flat-square&logo=gmail&logoColor=white]](mailto:you@example.com)
-
 </div>
 
 ### Tech Stack
